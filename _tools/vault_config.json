@@ -1,0 +1,58 @@
+{
+  "layer0_files": [
+    "00_SYSTEM_MAP.md",
+    "Dashboard MOC.md"
+  ],
+  "layer1_dirs": [
+    "10_PROJECTS",
+    "20_KNOWLEDGE",
+    "30_GUIDES"
+  ],
+  "isolated_dirs": [
+    "90_INBOX/",
+    "95_RAW_CONVERSATIONS/",
+    "99_ARCHIVE/",
+    "80_TEMPLATES/",
+    "_tools/"
+  ],
+  "required_keys": [
+    "id",
+    "type",
+    "domain",
+    "status",
+    "summary",
+    "updated"
+  ],
+  "valid_types": [
+    "system-map",
+    "domain-map",
+    "architecture",
+    "flow",
+    "decision",
+    "audit",
+    "guide",
+    "spec"
+  ],
+  "valid_domains": [
+    "meta",
+    "projects",
+    "knowledge",
+    "guides"
+  ],
+  "valid_statuses": [
+    "active",
+    "draft",
+    "superseded",
+    "deprecated",
+    "archived"
+  ],
+  "max_system_map_lines": 250,
+  "max_note_lines": 400,
+  "max_turn_lines": 150,
+  "max_turn_bytes": 20000,
+  "keep_head_lines": 80,
+  "keep_tail_lines": 20,
+  "max_file_body_bytes": 120000,
+  "keep_head_turns": 25,
+  "keep_tail_turns": 15
+}

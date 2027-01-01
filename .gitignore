@@ -1,0 +1,7 @@
+.obsidian/workspace*.json
+.trash/
+sync.log
+_tools/__pycache__/
+_tools/.sync_state.json
+*.pyc
+.DS_Store

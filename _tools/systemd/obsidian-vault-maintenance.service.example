@@ -1,0 +1,7 @@
+[Unit]
+Description=Weekly AI-optimized Obsidian vault sync, distill queue refresh, and 5-gate validation
+
+[Service]
+Type=oneshot
+WorkingDirectory=<ABSOLUTE_PATH_TO_VAULT>
+ExecStart=<ABSOLUTE_PATH_TO_VAULT>/_tools/weekly_maintenance.sh

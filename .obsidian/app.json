@@ -1,0 +1,13 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "90_INBOX",
+  "useMarkdownLinks": false,
+  "newLinkFormat": "relative",
+  "userIgnoreFilters": [
+    "^95_RAW_CONVERSATIONS/",
+    "^99_ARCHIVE/",
+    "^_tools/",
+    "^80_TEMPLATES/"
+  ],
+  "alwaysUpdateLinks": true
+}
