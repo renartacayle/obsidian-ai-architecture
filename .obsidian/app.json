@@ -7,7 +7,8 @@
     "^95_RAW_CONVERSATIONS/",
     "^99_ARCHIVE/",
     "^_tools/",
-    "^80_TEMPLATES/"
+    "^80_TEMPLATES/",
+    "^integrations/"
   ],
   "alwaysUpdateLinks": true
 }

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Obsidian AI Architecture — 3-Layer Progressive Disclosure Vault">
+  <rect width="1200" height="360" fill="#0B0F17"/>
+  <!-- subtle Swiss grid -->
+  <g stroke="#182032" stroke-width="1">
+    <line x1="0" y1="72" x2="1200" y2="72"/>
+    <line x1="0" y1="288" x2="1200" y2="288"/>
+    <line x1="60" y1="0" x2="60" y2="360"/>
+    <line x1="1140" y1="0" x2="1140" y2="360"/>
+    <line x1="680" y1="0" x2="680" y2="360"/>
+  </g>
+  <!-- Left editorial block -->
+  <rect x="60" y="72" width="6" height="40" fill="#38BDF8"/>
+  <text x="82" y="99" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2">OBSIDIAN TEMPLATE · OPEN SOURCE · MIT</text>
+  <text x="60" y="172" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">Obsidian AI</text>
+  <text x="60" y="224" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">Architecture</text>
+  <text x="60" y="266" fill="#94A3B8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">3-Layer Progressive Disclosure &amp; Zero-Token Validation Gates</text>
+  <text x="60" y="324" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">CLAUDE CODE · CURSOR · CODEX · GEMINI CLI · OBSIDIAN BASES</text>
+
+  <!-- Right architecture diagram -->
+  <!-- Layer 0 -->
+  <rect x="720" y="64" width="380" height="58" rx="6" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="740" y="88" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">LAYER 0 · AI ROUTER</text>
+  <text x="740" y="109" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">00_SYSTEM_MAP.md  (&lt;= 250 lines)</text>
+
+  <!-- Arrow 0 -> 1 -->
+  <line x1="910" y1="122" x2="910" y2="144" stroke="#38BDF8" stroke-width="1.5"/>
+  <polygon points="905,140 915,140 910,148" fill="#38BDF8"/>
+
+  <!-- Layer 1 -->
+  <rect x="720" y="148" width="380" height="68" rx="6" fill="#111827" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="740" y="172" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">LAYER 1 · CANONICAL LAZY-LOAD</text>
+  <text x="740" y="193" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">10_PROJECTS/ · 20_KNOWLEDGE/ · 30_GUIDES/</text>
+  <text x="740" y="208" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">status: active | superseded  ·  Source → Sink</text>
+
+  <!-- Dashed barrier -->
+  <line x1="720" y1="230" x2="1100" y2="230" stroke="#475569" stroke-width="1" stroke-dasharray="5,5"/>
+  <text x="910" y="226" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">ISOLATION GATE (GATE 4)</text>
+
+  <!-- Layer 2 -->
+  <rect x="720" y="242" width="380" height="54" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+  <text x="740" y="264" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">LAYER 2 · ISOLATED RAW STORAGE</text>
+  <text x="740" y="284" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">90_INBOX/ · 95_RAW_CONVERSATIONS/ (&lt;150 KB)</text>
+
+  <!-- Status pill -->
+  <rect x="720" y="308" width="380" height="28" rx="4" fill="#06281E" stroke="#10B981" stroke-width="1"/>
+  <text x="910" y="326" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">5 HEALTH GATES  ·  0 AI TOKENS  ·  ERRORS = 0</text>
+</svg>

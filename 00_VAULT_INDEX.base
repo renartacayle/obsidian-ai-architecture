@@ -1,0 +1,69 @@
+filters:
+  and:
+    - file.ext == "md"
+    - 'id != ""'
+    - '!file.inFolder("80_TEMPLATES")'
+    - '!file.inFolder("90_INBOX")'
+    - '!file.inFolder("95_RAW_CONVERSATIONS")'
+    - '!file.inFolder("99_ARCHIVE")'
+    - '!file.inFolder("_tools")'
+    - '!file.inFolder("integrations")'
+
+properties:
+  note.id:
+    displayName: ID
+  note.type:
+    displayName: Type
+  note.domain:
+    displayName: Domain
+  note.status:
+    displayName: Status
+  note.summary:
+    displayName: Summary
+  note.updated:
+    displayName: Updated
+  note.superseded_by:
+    displayName: Superseded By
+
+views:
+  - type: table
+    name: Active Knowledge
+    filters:
+      and:
+        - 'status == "active"'
+    order:
+      - file.name
+      - domain
+      - type
+      - summary
+      - updated
+    sort:
+      - property: domain
+        direction: ASC
+      - property: updated
+        direction: DESC
+
+  - type: table
+    name: Domain Maps
+    filters:
+      and:
+        - 'type == "domain-map"'
+    order:
+      - file.name
+      - domain
+      - status
+      - summary
+      - updated
+
+  - type: table
+    name: Superseded & History
+    filters:
+      or:
+        - 'status == "superseded"'
+        - 'status == "deprecated"'
+    order:
+      - file.name
+      - domain
+      - status
+      - superseded_by
+      - updated

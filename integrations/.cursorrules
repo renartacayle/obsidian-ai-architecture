@@ -1,0 +1,9 @@
+# Cursor Rules — 3-Layer Progressive Disclosure Obsidian Vault
+
+1. Always start context lookup at `00_SYSTEM_MAP.md`, then open only the target domain's `00_MAP.md`.
+2. Scan YAML frontmatter (`id`, `type`, `domain`, `status`, `summary`, `depends_on`, `updated`) before opening full Markdown bodies.
+3. Treat only `status: active` notes as authoritative; follow `superseded_by` on `status: superseded` notes.
+4. Always cross-check implementation claims against `source_of_truth` paths on disk.
+5. Exclude `90_INBOX/`, `95_RAW_CONVERSATIONS/`, `99_ARCHIVE/`, `80_TEMPLATES/`, `integrations/`, and `_tools/` from default retrieval unless running distillation or explicitly requested.
+6. Never create wikilinks from Layer 0–1 notes into Layer 2 directories (enforced by Gate 4).
+7. When adding or editing Layer 0–1 notes, preserve the YAML contract in `_tools/vault_config.json` and run `python3 _tools/validate_and_index.py --rebuild && python3 _tools/validate_and_index.py`.

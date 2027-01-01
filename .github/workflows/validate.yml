@@ -1,0 +1,36 @@
+name: Validate Vault
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Verify auto-index tables are up to date
+        run: |
+          python3 _tools/validate_and_index.py --rebuild
+          git diff --exit-code
+
+      - name: Run 5 deterministic health gates
+        run: python3 _tools/validate_and_index.py
+
+      - name: Run isolated pipeline test suite
+        run: python3 _tools/test_pipeline.py
+
+      - name: Check shell script syntax
+        run: bash -n _tools/weekly_maintenance.sh

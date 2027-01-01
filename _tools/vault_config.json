@@ -13,7 +13,8 @@
     "95_RAW_CONVERSATIONS/",
     "99_ARCHIVE/",
     "80_TEMPLATES/",
-    "_tools/"
+    "_tools/",
+    "integrations/"
   ],
   "required_keys": [
     "id",
